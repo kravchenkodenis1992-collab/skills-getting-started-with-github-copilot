@@ -74,6 +74,38 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.activity-participants {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-left: 3px solid #0066cc;
+  border-radius: 4px;
+  background-color: #eef4ff;
+  font-size: 0.9rem;
+}
+
+.activity-participants h5 {
+  margin-bottom: 4px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.activity-participants ul {
+  list-style: none;
+}
+
+.activity-participants li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+
+.activity-participants p {
+  margin-bottom: 0;
+  color: #555;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
@@ -106,6 +138,38 @@ button {
 
 button:hover {
   background-color: #3949ab;
+}
+
+.participant-remove {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: #a02323;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.participant-remove:hover:not(:disabled) {
+  background-color: #fce4e4;
+}
+
+.participant-remove:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+.participant-remove:disabled {
+  opacity: 0.5;
+  background-color: transparent;
+  cursor: wait;
+}
+
+.activity-participants .participant-error:not(:empty) {
+  margin-top: 6px;
+  color: #a02323;
 }
 
 .message {
